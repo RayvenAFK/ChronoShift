@@ -32,10 +32,14 @@ Special Thanks for Assets used for this game:
 
 Graphics:
 https://free-game-assets.itch.io/free-sky-with-clouds-background-pixel-art-set
+
 https://pixelfranek.itch.io/parallax-city-looping
+
 https://shackhal.itch.io/multi-platformer-tileset
 
 Audios:
 https://shapeforms.itch.io/shapeforms-audio-free-sfx
+
 https://alkakrab.itch.io/free-sci-fi-music-2
+
 https://heltonyan.itch.io/retroanimesfx
