@@ -118,7 +118,7 @@ Settings.text = {
 }
 
 Settings.credits = {
-    { heading = "CHRONO//SHIFT", lines = { "A platformer about two worlds" } },
+    { heading = "CHRONO//SHIFT", lines = { "Shift through two different eras to solve puzzles!" } },
     { heading = "BY", lines = { "FaultedRay" } },
     { heading = "ART", lines = { "Character Sprites by FaultedRay", "City background layers by PixelFranek", "Medieval background layers by shackal", "Cloud background layers from ITCH.IO Free Game Assets" } },
     { heading = "MUSIC & SOUND", lines = { "Helton Yan's Old School Shonen Music Pack", "Sci-Fi Music Pack Vol. 2 by alkakrab" , "Shapeforms' Audio Free Sound Effects."} },
